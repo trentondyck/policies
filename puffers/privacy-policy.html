@@ -24,7 +24,7 @@
   <nav><a href="index.html">← Puffers</a></nav>
 
   <h1>Privacy Policy</h1>
-  <p><em>Last updated: 29 October 2026</em></p>
+  <p><em>Last updated: 16 December 2026</em></p>
   <p>Puffers is a shared inhaler dose tracker for Android and iPhone. It helps caregivers log a person's
      inhaler doses, count the puffs remaining, and coordinate so a dose is never missed or
      double-given. This policy explains what data the app handles and why.</p>
@@ -36,8 +36,10 @@
         ("Sign in with Apple", iPhone) or <strong>Firebase Authentication</strong> (Google, for
         email/password accounts) — we never see or store your password.</li>
     <li>You can use Puffers <strong>as a guest</strong>, without an account. A guest's medications,
-        doses and photos stay on the phone; the only thing sent to us is the phone's device ID and a
-        few counts (below).</li>
+        doses and photos stay on the phone; only the phone's device ID, a few
+        counts and basic usage events are sent to us (below).</li>
+    <li>Feedback is always <strong>optional and anonymized</strong>: it is saved without your name,
+        email, account or device ID.</li>
     <li>Data you create (medications, doses, household members) is stored on your device and, when
         you sign in, on the app's own server so it can sync to the other phones in your household.</li>
     <li>Your household's data is visible only to members <strong>you</strong> approve. It is never sold.</li>
@@ -64,18 +66,31 @@
         <td>So you can refer back to dosage instructions</td><td>Device + app server</td></tr>
     <tr><td><strong>Device ID</strong> — the app-specific device ID (Android's device ID, or a random
         ID kept on your iPhone), the platform and app version, and counts of your medications and
-        logged doses (never their names, doses or contents). Sent when you use Puffers as a guest,
+        logged doses with the time of the latest one (never their names, amounts or contents). Sent when you use Puffers as a guest,
         and when you create an account</td>
         <td>Analytics and fraud prevention: one free trial per phone, and how many people use guest
         mode. Not shared with anyone</td><td>App server</td></tr>
+    <tr><td><strong>App usage events</strong> — which steps you reach in the app (for example, that a
+        medication was added or the subscription screen was shown), whether your phone can show
+        reminders, and counts of how reminders were answered. Never medication names, doses or dose
+        times. Linked to your device ID and, if you have one, your account</td>
+        <td>To fix problems and improve Puffers. Not shared with anyone</td><td>App server</td></tr>
+    <tr><td><strong>Optional feedback</strong> — your answers to a feedback survey, if you choose to
+        send them. <strong>These are anonymized:</strong> they are saved without your name, email,
+        account or device ID, with only the date, platform and app version, so we can't tell who
+        wrote them. Please don't include personal or medical details in your answers</td>
+        <td>To improve Puffers. Not shared with anyone</td><td>App server</td></tr>
   </table>
   <p><strong>Guest mode.</strong> If you continue as a guest, your household, medications, dose log
      and photos are stored only on your device (and in your phone's backup, if you have backup turned
-     on). Nothing but the device ID and counts above reaches our server. If you later create an
+     on). Only the device ID, counts and usage events above, and any anonymized feedback you choose
+     to send, reach our server. If you later create an
      account, that data is uploaded to it so it can sync and be backed up like any account's.</p>
   <p>Medication and dose information is <strong>health-related personal data</strong>. It is
      collected only because you enter it, and used only to provide the tracking and sharing features
-     of the app.</p>
+     of the app. We also count how many people are actively using Puffers. One more check stays on
+     your phone: the app looks at whether you logged doses regularly and then stopped, to decide
+     whether to show you a feedback request. The result is not sent to us.</p>
 
   <h2>How data is stored and protected</h2>
   <ul>
@@ -111,7 +126,8 @@
     <li>The device ID record (the ID, no medication data) and a one-way hash of the account's email
         are kept after deletion, together with when the free trial started and whether the
         one-time extra free month was used, so that neither can be restarted by deleting and
-        re-creating an account. The counts are cleared.</li>
+        re-creating an account. The counts are cleared, and your usage events are deleted.
+        Anonymized feedback can't be traced back to you, so it can't be found and deleted.</li>
   </ul>
 
   <h2>Permissions</h2>
